@@ -1,0 +1,34 @@
+# Random Chat · English MTL patch
+
+An unofficial, free English text patch for the dating-sim mode of [Random Chat on Steam](https://store.steampowered.com/app/2244200/). Requires your own copy of the Korean Windows release.
+
+**[Download the v0.1.0 beta ZIP](https://github.com/Dezerck/randomchat-english-patch/releases/download/v0.1.0-beta/RandomChat-English-v0.1.0-beta.zip)** · [Release notes and checksum](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.0-beta)
+
+## What's translated
+
+The patch covers Ha-min, Seong-a, Yuri and Rira, including choices, related phone messages, social posts, town dialogue and many interface labels. The original story mode remains in Korean. Voice acting is unchanged. Some graphics and labels still contain Korean text.
+
+This is an AI translation with AI-assisted review. Installation and restoration were tested on copies of the four game files. Full playthrough testing is pending.
+
+## Install
+
+You'll need a clean Steam installation matching **build 20314981**, 64-bit Windows 10 or 11, .NET Framework 4.8 and about 500 MB free on the game drive.
+
+1. Close Random Chat. In Steam, right-click the game and choose **Manage → Browse local files**.
+2. Extract `RandomChat-English-v0.1.0-beta.zip`. Move the folder containing `Patch.exe` next to `RandomChat.exe`. Keep all nine `.delta` files with the installer.
+3. Run `Patch.exe`, check the displayed game path, type **I** and press Enter.
+4. Wait for “English installed and verified.” Launch the game through Steam and select dating-sim mode.
+
+Download the named patch ZIP from Releases. GitHub’s automatic source archives contain only the repository files.
+
+## Restore
+
+Close the game, run the same installer, type **U** and press Enter. Keep `RandomChat_Data/RandomChat-English-backup-20314981` until the original files are restored. See [README.txt](README.txt) for compatibility and recovery instructions.
+
+## How it works
+
+The unsigned installer runs offline. It checks SHA-256 hashes, backs up the originals and applies binary differences to four files. It stops on an incompatible build or unexpected modification. The changes include English UI strings and dialogue word wrapping. No full game files or voice tracks are included. You can inspect [Patch.cs](Patch.cs) or compile it yourself.
+
+Please [report translation and display issues](https://github.com/Dezerck/randomchat-english-patch/issues) with the route, preceding choice, build and a screenshot of the whole text box. Mark spoilers and hide personal information.
+
+This independent fan project is unaffiliated with the game's creators.
