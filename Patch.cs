@@ -20,17 +20,17 @@ class RandomChatEnglish {
         }
     }
     static readonly Item[] Items = {
-        new Item(@"resources.assets","7c20ef5fc8cd34083b0d50665e77b78b576a50fb388419efe75a071099ef4afb","ddbf1b9ba6665812decd42355a030346df5f2e12cf062bb48326bd95fdf90d58",
-            new Block("0.delta",18203816,18024744,"0d448ae1180cb34cc9e3269a9c43f80a340ced7b0c9dbcfc3940f118e0d5f206")),
-        new Item(@"level0","333752a9a90954d7a29452e22610debf095deea08f6ff87712bef181ba114ad8","e355c1e5ccc933744aaf1fbc31519a4da7a9bbaedc41bb44e4efda1d587c7018",
-            new Block("1.delta",7995768,7991808,"e8cde1c2bab5cd7ce1026b9e0af67f34fe3e8218b0bdb3d7a4687c078dfc7346")),
-        new Item(@"sharedassets0.assets","943ad089184ca5f4cc11fcf87c8d457ded55b9455026ca3b32847add94b10523","60ec6ffd57cba77de3608eaca92f256e37f10459cd12f12f9a101d658a470fc6",
-            new Block("2.0.delta",16879648,16879520,"752e475bd4aa1004893131b5266845e35789d9c6e3a3e0cfbf1af12a96c40469"),
-            new Block("2.1.delta",16879648,16879520,"edea842de7443865d2cabd89cad7fa7d4f0083942267a0c809df5a8a32670059"),
-            new Block("2.2.delta",16879648,16879520,"41319a848a5d9aad8373019b0533d53b58890b2210e9403cd72b926902ad7fd6"),
-            new Block("2.3.delta",16879648,16879520,"6777ac5f40743bf4bc66ee9c2436c9fa884a7791a6985775e91abfd3c4c57885"),
-            new Block("2.4.delta",16879648,16879520,"990f145209acc0c1cc3590b40034aef8756b94be12124ee5d1c3bf1c8b41e18e"),
-            new Block("2.5.delta",16879648,16879520,"316f579cb53932ff75720d7e21a01b877b1f1ddfb071ae21e806ce99ff9a5333")),
+        new Item(@"resources.assets","7c20ef5fc8cd34083b0d50665e77b78b576a50fb388419efe75a071099ef4afb","397df9b33f23f0b3d908bdf20acf6621945c0ad16f68862781d52e3f240d84cf",
+            new Block("0.delta",18203816,18023904,"a2940e5c2ee58dbe088b8f4656a1f231e9b52220ed68e199a89046ccfc437e8b")),
+        new Item(@"level0","333752a9a90954d7a29452e22610debf095deea08f6ff87712bef181ba114ad8","2ef1be4887248b053966ebf5cc3501f462f384e7b446529c32b1dc00e06d9fd0",
+            new Block("1.delta",7995768,7991640,"00cdbd0b7cf17523b38ed46c1c1412d8b7a30b664ec8d2568bf6771d5770bac4")),
+        new Item(@"sharedassets0.assets","943ad089184ca5f4cc11fcf87c8d457ded55b9455026ca3b32847add94b10523","a8506b808e44ac9f09ac27e1268f33cfaa936c3a693d14feddb3b6d7417b73c6",
+            new Block("2.0.delta",16879648,16879516,"cdb447d28cd6e4b96715864675486f437d7ad4d03bb8d4f5552962bb7ab8c9e7"),
+            new Block("2.1.delta",16879648,16879516,"7e44ff7a4b740e4bb588f8d60ac773e856bdfea010b2543ea891f8fe2d71a136"),
+            new Block("2.2.delta",16879648,16879516,"44c520d3f4440530943663f3089992a4891fba1f28d2cc64cae5f34cd98a1dbf"),
+            new Block("2.3.delta",16879648,16879516,"69b06d4a6f0c67f3c2b0df457a57ba4639754fb6c3254cf870e9a41b6d2bad34"),
+            new Block("2.4.delta",16879648,16879516,"512926e5f0f35e4109848b95a0451c778ee5c613c48ec6ff73e999df0a04e9d1"),
+            new Block("2.5.delta",16879648,16879516,"178e5be8ff358b42e135c300a698a85a86fd97eba1affd44acec7bd99dd0e71a")),
         new Item(@"Managed\Assembly-CSharp-firstpass.dll","b44ef595a62d0ba595106e77fee20b1921613e3d10b3d43f7cd2aef8401ba477","9eb127b42c0fd391d8f82f7441422a1e4c811ef0295bb79edf1280a4755f3aa8",
             new Block("3.delta",2845696,2828800,"4f48220e5bb5e11eaf5e66b0e7b9198a9150f8e03bf7c5079a1e791eb8af3db6"))
     };
@@ -146,7 +146,7 @@ class RandomChatEnglish {
         Console.WriteLine("Original backup retained in "+Backup);
     }
     static int Main() {
-        Console.WriteLine("Random Chat | Unofficial English MTL | v0.1.0 beta | Steam 20314981");
+        Console.WriteLine("Random Chat | Unofficial English MTL | v0.1.1 beta | Steam 20314981");
         Console.WriteLine("Game data: "+Data);
         Console.WriteLine("Close the game. Type I to install, U to restore, or press Enter to cancel.");
         string op=(Console.ReadLine()??"").Trim().ToUpperInvariant();

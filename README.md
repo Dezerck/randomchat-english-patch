@@ -2,7 +2,13 @@
 
 An unofficial, free English text patch for the dating-sim mode of [Random Chat on Steam](https://store.steampowered.com/app/2244200/). Requires your own copy of the Korean Windows release.
 
-**[Download the v0.1.0 beta ZIP](https://github.com/Dezerck/randomchat-english-patch/releases/download/v0.1.0-beta/RandomChat-English-v0.1.0-beta.zip)** · [Release notes and checksum](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.0-beta)
+**[Download the v0.1.1 beta ZIP](https://github.com/Dezerck/randomchat-english-patch/releases/download/v0.1.1-beta/RandomChat-English-v0.1.1-beta.zip)** · [Release notes and checksum](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.1-beta)
+
+## What's new in v0.1.1
+
+Shorter Rank and Pay labels on job cards. English names and descriptions for all 20 gifts. Product artwork is unchanged.
+
+**Updating from v0.1.0?** Close the game and use the [previous installer](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.0-beta) with **U** to restore the original files first. Then install v0.1.1 with **I**. Keep the two installer folders separate.
 
 ## What's translated
 
@@ -15,7 +21,7 @@ This is an AI translation with AI-assisted review. Installation and restoration 
 You'll need a clean Steam installation matching **build 20314981**, 64-bit Windows 10 or 11, .NET Framework 4.8 and about 500 MB free on the game drive.
 
 1. Close Random Chat. In Steam, right-click the game and choose **Manage → Browse local files**.
-2. Extract `RandomChat-English-v0.1.0-beta.zip`. Move the folder containing `Patch.exe` next to `RandomChat.exe`. Keep all nine `.delta` files with the installer.
+2. Extract `RandomChat-English-v0.1.1-beta.zip`. Move the folder containing `Patch.exe` next to `RandomChat.exe`. Keep all nine `.delta` files with the installer.
 3. Run `Patch.exe`, check the displayed game path, type **I** and press Enter.
 4. Wait for “English installed and verified.” Launch the game through Steam and select dating-sim mode.
 
