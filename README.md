@@ -2,13 +2,13 @@
 
 An unofficial, free English text patch for the dating-sim mode of [Random Chat on Steam](https://store.steampowered.com/app/2244200/). Requires your own copy of the Korean Windows release.
 
-**[Download the v0.1.2 beta ZIP](https://github.com/Dezerck/randomchat-english-patch/releases/download/v0.1.2-beta/RandomChat-English-v0.1.2-beta.zip)** · [Release notes and checksum](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.2-beta)
+**[Download the v0.1.3 beta ZIP](https://github.com/Dezerck/randomchat-english-patch/releases/download/v0.1.3-beta/RandomChat-English-v0.1.3-beta.zip)** · [Release notes and checksum](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.3-beta)
 
-## What's new in v0.1.2
+## What's new in v0.1.3
 
-The phone chats you get after sending a gift are now in English, for all 20 gifts and all four heroines.
+55 wording and consistency fixes across the four routes and town dialogue, including name spellings and lines that read too literally.
 
-**Updating from an earlier version?** Close the game and run the installer you used before ([v0.1.1](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.1-beta) or [v0.1.0](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.0-beta)) with **U** to restore the original files first. Then install v0.1.2 with **I**. Keep the two installer folders separate.
+**Updating from an earlier version?** Close the game and run the installer you used before ([v0.1.2](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.2-beta), [v0.1.1](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.1-beta) or [v0.1.0](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.0-beta)) with **U** to restore the original files first. Then install v0.1.3 with **I**. Keep the two installer folders separate.
 
 ## What's translated
 
@@ -21,7 +21,7 @@ This is an AI translation with AI-assisted review. Installation and restoration 
 You'll need a clean Steam installation matching **build 20314981**, 64-bit Windows 10 or 11, .NET Framework 4.8 and about 500 MB free on the game drive.
 
 1. Close Random Chat. In Steam, right-click the game and choose **Manage → Browse local files**.
-2. Extract `RandomChat-English-v0.1.2-beta.zip`. Move the folder containing `Patch.exe` next to `RandomChat.exe`. Keep all nine `.delta` files with the installer.
+2. Extract `RandomChat-English-v0.1.3-beta.zip`. Move the folder containing `Patch.exe` next to `RandomChat.exe`. Keep all nine `.delta` files with the installer.
 3. Run `Patch.exe`, check the displayed game path, type **I** and press Enter.
 4. Wait for “English installed and verified.” Launch the game through Steam and select dating-sim mode.
 
