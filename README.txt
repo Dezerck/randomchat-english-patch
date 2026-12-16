@@ -1,4 +1,4 @@
-RANDOM CHAT  /  ENGLISH MTL  /  v0.1.1 beta
+RANDOM CHAT  /  ENGLISH MTL  /  v0.1.2 beta
 Unofficial fan translation for the Korean Windows Steam release
 Steam app 2244200  |  Build 20314981  |  64-bit Windows 10/11
 
@@ -14,8 +14,8 @@ and labels remain Korean. The translation uses AI and has had an AI
 review. Wording and layout issues may remain. Full playthrough testing
 of all routes is still pending.
 
-UPDATING FROM v0.1.0
-Close the game. Use the old v0.1.0 installer with U to restore the
+UPDATING FROM v0.1.0 OR v0.1.1
+Close the game. Use the installer you used before with U to restore the
 originals first. Install this version with I from its own folder.
 
 INSTALL
@@ -27,7 +27,7 @@ INSTALL
    RandomChat
      RandomChat.exe
      RandomChat_Data
-     RandomChat-English-v0.1.1-beta
+     RandomChat-English-v0.1.2-beta
        Patch.exe
        Patch.cs
        README.txt
