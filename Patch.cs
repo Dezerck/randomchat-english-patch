@@ -20,8 +20,8 @@ class RandomChatEnglish {
         }
     }
     static readonly Item[] Items = {
-        new Item(@"resources.assets","7c20ef5fc8cd34083b0d50665e77b78b576a50fb388419efe75a071099ef4afb","38448cff0aa7a63f3ca38f8241a04a8a798afec61c878a7ac95db6d454de1ee1",
-            new Block("0.delta",18203816,18023944,"0558f9699016a8c8d013593e4bec5c34b9217efc244aae0476e7705bd66d2f2b")),
+        new Item(@"resources.assets","7c20ef5fc8cd34083b0d50665e77b78b576a50fb388419efe75a071099ef4afb","a031c873897670911d8617586b8968bb2bbda3c02e4f9ef039f5f3a077043da4",
+            new Block("0.delta",18203816,18023392,"3881d227c60c94d9846ac12cd98e8f1e977cdaf21b60d698fafa88ee5caa3abf")),
         new Item(@"level0","333752a9a90954d7a29452e22610debf095deea08f6ff87712bef181ba114ad8","2ef1be4887248b053966ebf5cc3501f462f384e7b446529c32b1dc00e06d9fd0",
             new Block("1.delta",7995768,7991640,"00cdbd0b7cf17523b38ed46c1c1412d8b7a30b664ec8d2568bf6771d5770bac4")),
         new Item(@"sharedassets0.assets","943ad089184ca5f4cc11fcf87c8d457ded55b9455026ca3b32847add94b10523","a8506b808e44ac9f09ac27e1268f33cfaa936c3a693d14feddb3b6d7417b73c6",
@@ -146,7 +146,7 @@ class RandomChatEnglish {
         Console.WriteLine("Original backup retained in "+Backup);
     }
     static int Main() {
-        Console.WriteLine("Random Chat | Unofficial English MTL | v0.1.3 beta | Steam 20314981");
+        Console.WriteLine("Random Chat | Unofficial English MTL | v0.1.4 beta | Steam 20314981");
         Console.WriteLine("Game data: "+Data);
         Console.WriteLine("Close the game. Type I to install, U to restore, or press Enter to cancel.");
         string op=(Console.ReadLine()??"").Trim().ToUpperInvariant();

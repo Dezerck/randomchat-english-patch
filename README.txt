@@ -1,4 +1,4 @@
-RANDOM CHAT  /  ENGLISH MTL  /  v0.1.3 beta
+RANDOM CHAT  /  ENGLISH MTL  /  v0.1.4 beta
 Unofficial fan translation for the Korean Windows Steam release
 Steam app 2244200  |  Build 20314981  |  64-bit Windows 10/11
 
@@ -27,7 +27,7 @@ INSTALL
    RandomChat
      RandomChat.exe
      RandomChat_Data
-     RandomChat-English-v0.1.3-beta
+     RandomChat-English-v0.1.4-beta
        Patch.exe
        Patch.cs
        README.txt
