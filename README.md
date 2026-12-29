@@ -1,18 +1,18 @@
 # Random Chat · English MTL patch
 
-An unofficial, free English text patch for the dating-sim mode of [Random Chat on Steam](https://store.steampowered.com/app/2244200/). Requires your own copy of the Korean Windows release.
+An unofficial, free English text patch for the original story mode and the dating-sim mode of [Random Chat on Steam](https://store.steampowered.com/app/2244200/). Requires your own copy of the Korean Windows release.
 
-**[Download the v0.1.4 beta ZIP](https://github.com/Dezerck/randomchat-english-patch/releases/download/v0.1.4-beta/RandomChat-English-v0.1.4-beta.zip)** · [Release notes and checksum](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.4-beta)
+**[Download the v0.2.0 beta ZIP](https://github.com/Dezerck/randomchat-english-patch/releases/download/v0.2.0-beta/RandomChat-English-v0.2.0-beta.zip)** · [Release notes and checksum](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.2.0-beta)
 
-## What's new in v0.1.4
+## What's new in v0.2.0
 
-All six part-time jobs, the movie theater scenes and the Solo Ending are now in English, along with their skip summaries.
+The original story mode is now in English: every scene, event, phone chat, social post and scene summary, plus the background chatter around school and town. The missing scene summaries for the Seong-a and Yuri dating-sim routes are in English too.
 
-**Updating from an earlier version?** Close the game and run the installer you used before ([v0.1.3](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.3-beta), [v0.1.2](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.2-beta), [v0.1.1](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.1-beta) or [v0.1.0](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.0-beta)) with **U** to restore the original files first. Then install v0.1.4 with **I**. Keep the two installer folders separate.
+**Updating from an earlier version?** Close the game and run the installer you used before ([v0.1.4](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.4-beta), [v0.1.3](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.3-beta), [v0.1.2](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.2-beta), [v0.1.1](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.1-beta) or [v0.1.0](https://github.com/Dezerck/randomchat-english-patch/releases/tag/v0.1.0-beta)) with **U** to restore the original files first. Then install v0.2.0 with **I**. Keep the two installer folders separate.
 
 ## What's translated
 
-The patch covers Ha-min, Seong-a, Yuri and Rira, including choices, related phone messages, gift replies, part-time jobs, movies, social posts, town dialogue and many interface labels. The original story mode remains in Korean. Voice acting is unchanged. Some graphics and labels still contain Korean text.
+The patch covers the original story mode and the Ha-min, Seong-a, Yuri and Rira dating-sim routes, including choices, related phone messages, gift replies, part-time jobs, movies, social posts, town dialogue and many interface labels. Voice acting is unchanged. Some graphics and labels still contain Korean text.
 
 This is an AI translation with AI-assisted review. Installation and restoration were tested on copies of the four game files. Full playthrough testing is pending.
 
@@ -21,9 +21,9 @@ This is an AI translation with AI-assisted review. Installation and restoration 
 You'll need a clean Steam installation matching **build 20314981**, 64-bit Windows 10 or 11, .NET Framework 4.8 and about 500 MB free on the game drive.
 
 1. Close Random Chat. In Steam, right-click the game and choose **Manage → Browse local files**.
-2. Extract `RandomChat-English-v0.1.4-beta.zip`. Move the folder containing `Patch.exe` next to `RandomChat.exe`. Keep all nine `.delta` files with the installer.
+2. Extract `RandomChat-English-v0.2.0-beta.zip`. Move the folder containing `Patch.exe` next to `RandomChat.exe`. Keep all nine `.delta` files with the installer.
 3. Run `Patch.exe`, check the displayed game path, type **I** and press Enter.
-4. Wait for “English installed and verified.” Launch the game through Steam and select dating-sim mode.
+4. Wait for “English installed and verified.” Launch the game through Steam and pick either mode.
 
 Download the named patch ZIP from Releases. GitHub’s automatic source archives contain only the repository files.
 

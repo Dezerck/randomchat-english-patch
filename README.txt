@@ -1,4 +1,4 @@
-RANDOM CHAT  /  ENGLISH MTL  /  v0.1.4 beta
+RANDOM CHAT  /  ENGLISH MTL  /  v0.2.0 beta
 Unofficial fan translation for the Korean Windows Steam release
 Steam app 2244200  |  Build 20314981  |  64-bit Windows 10/11
 
@@ -6,9 +6,9 @@ This free text patch requires your own compatible copy of Random Chat.
 https://store.steampowered.com/app/2244200/
 
 COVERAGE
-Ha-min, Seong-a, Yuri and Rira in dating-sim mode. Includes choices,
-related phone and social messages, shared events, town dialogue and
-many interface labels. The original story mode is still in Korean.
+The original story mode, and Ha-min, Seong-a, Yuri and Rira in
+dating-sim mode. Includes choices, phone and social messages, events,
+scene summaries, town dialogue and many interface labels.
 Korean voice acting is unchanged. There is no English dub. Some art
 and labels remain Korean. The translation uses AI and has had an AI
 review. Wording and layout issues may remain. Full playthrough testing
@@ -27,7 +27,7 @@ INSTALL
    RandomChat
      RandomChat.exe
      RandomChat_Data
-     RandomChat-English-v0.1.4-beta
+     RandomChat-English-v0.2.0-beta
        Patch.exe
        Patch.cs
        README.txt
@@ -35,7 +35,7 @@ INSTALL
 
 4. Run Patch.exe from the extracted folder. Check the displayed path.
    Type I and press Enter. Wait for "English installed and verified."
-5. Start the game through Steam and choose the dating-sim mode.
+5. Start the game through Steam and choose either mode.
 
 RESTORE
 Close the game. Run the same Patch.exe, type U and press Enter.
